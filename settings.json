@@ -1,0 +1,48 @@
+{
+  "bot-account": {
+    "username": "ServerBot", 
+    "password": "",
+    "type": "mojang"
+  },
+
+  "server": {
+    "ip": "PhasmoSteam.aternos.me", 
+    "port": 33555,   
+    "version": "1.12.1"   
+  },
+  
+  "position": {
+    "enabled": false,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+
+  "utils": {
+    "auto-auth": {
+      "enabled": false,
+      "password": ""
+    },
+
+    "anti-afk": {
+      "enabled": true,
+      "sneak": true
+    },
+
+    "chat-messages": {
+      "enabled": true,
+      "repeat": true,
+      "repeat-delay": 60,
+
+      "messages": [
+        "De server gaat om 00:00 dicht!",
+        "Veel plezier!",
+        "Check onze website voor meer info!"
+      ]
+    },
+
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-recconect-delay": 5000
+  }
+}
